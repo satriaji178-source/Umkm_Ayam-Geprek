@@ -1,0 +1,52 @@
+/* style.css */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fffaf5;
+}
+
+/* Custom Override untuk Brand Color */
+.bg-brand {
+    background: linear-gradient(135deg, #ff4500, #ff6347);
+}
+
+.text-brand {
+    color: #ff4500;
+}
+
+.font-heading {
+    font-family: "Luckiest Guy", cursive;
+    letter-spacing: 2px;
+}
+
+.btn-brand {
+    background-color: #ff4500;
+    color: white;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(255, 69, 0, 0.3);
+    transition: all 0.3s;
+}
+
+.btn-brand:hover {
+    background-color: #e63e00;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Navbar Logo */
+.navbar-brand img {
+    border-radius: 50%;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+/* Gallery Hover Effect handled via jQuery/CSS transition */
+.gallery-card {
+    transition: transform 0.3s;
+    cursor: pointer;
+}

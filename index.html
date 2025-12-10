@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Ayam Geprek Nyosss</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-brand sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand font-heading" href="index.html">
+                <img src="images/Logo Ayam Geprek Maknyosss.webp" alt="Logo" width="40" height="40" class="d-inline-block me-2"> AYAM GEPREK NYOSSS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-menu navbar-nav ms-auto fw-bold">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produk.html">Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-light p-5 mb-4 rounded-3 text-center">
+        <div class="container-fluid py-5">
+            <h1 class="display-4 fw-bold font-heading text-brand">PEDASNYA BIKIN NAGIH!</h1>
+            <p class="col-md-8 fs-4 mx-auto">Nikmati sensasi ayam geprek dengan sambal asli nusantara.</p>
+            <a href="produk.html" class="btn btn-brand btn-lg px-4 gap-3">ORDER SEKARANG</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="mb-5">
+            <h2 class="text-center mb-4 font-heading text-brand">Menu Favorit</h2>
+            <div id="carouselExampleIndicators" class="carousel slide rounded shadow overflow-hidden" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/images-1.webp" class="d-block w-100" alt="Sambal Geprek" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Ayam Sambal Geprek</h5>
+                            <p>Menu andalan dengan pedas yang nendang.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/iamges-2.webp" class="d-block w-100" alt="Sambal Matah" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Ayam Sambal Matah</h5>
+                            <p>Segarnya sambal matah khas Bali.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/image-4.webp" class="d-block w-100" alt="Sambal Ijo" style="height: 400px; object-fit: cover;">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                            <h5>Ayam Sambal Ijo</h5>
+                            <p>Gurih dan pedasnya cabe hijau pilihan.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="text-center mb-4 font-heading text-brand">Kata Mereka</h2>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-warning shadow-sm">
+                        <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                                <p>"Rasanya enak dan pedasnya NAMPOL!!!"</p>
+                                <footer class="blockquote-footer">Joko, <cite title="Source Title">Mahasiswa</cite></footer>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-warning shadow-sm">
+                        <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                                <p>"Ayamnya krispi banget, sambal ijonya juara."</p>
+                                <footer class="blockquote-footer">Siti, <cite title="Source Title">Karyawan</cite></footer>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center py-4 mt-auto">
+        <p class="mb-0">&copy; 2025 Ayam Geprek Maknyosss. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
